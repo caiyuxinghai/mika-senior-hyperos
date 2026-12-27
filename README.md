@@ -37,6 +37,8 @@
 
 ### 1. 准备电脑与手机
 
+> **国内无 VPN 网络下载提示**：`raw.githubusercontent.com` 在国内部分网络下直连较慢或超时。电脑下载整个方案优先在仓库页面点 **Code › Download ZIP**（压缩包走 `codeload.github.com`）；给 Mika 导入技能如果粘贴链接拉取失败，直接打开 `skills/*/SKILL.md` **复制全文粘贴**即可，最稳。
+
 1. 电脑安装 Google 官方 Platform-Tools，并把 `adb` 加入 `PATH`：
    <https://developer.android.com/tools/releases/platform-tools>
 2. 手机上安装 Mika 官方 APK（只从官方 Releases 下载）：
